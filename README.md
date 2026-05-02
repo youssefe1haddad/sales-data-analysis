@@ -1,18 +1,23 @@
 # Sales Data Analysis with Python
 
 ## Project Overview
-This project analyzes sales transaction data using Python to identify revenue trends, top-performing products, regional sales performance, and key business metrics.
 
-The goal of the project is to demonstrate basic data cleaning, transformation, KPI calculation, and visualization skills for data analysis.
+This project analyzes sales transaction data using Python to identify revenue trends, top-performing products, regional performance, product category performance, and customer payment behavior.
+
+The goal of this project is to demonstrate basic data cleaning, data transformation, KPI calculation, and data visualization skills for data analysis.
 
 ## Tools Used
+
 - Python
 - Pandas
 - Matplotlib
+- Excel
 - Jupyter Notebook
 
 ## Dataset
-The dataset contains sample sales transactions with the following fields:
+
+The dataset contains sample sales transaction records with the following columns:
+
 - Order ID
 - Order Date
 - Customer Name
@@ -23,20 +28,58 @@ The dataset contains sample sales transactions with the following fields:
 - Unit Price
 - Payment Method
 
-## Key Analysis Performed
-- Calculated total revenue, total orders, total quantity sold, and average order value
-- Analyzed monthly revenue trends
-- Identified top-performing products
-- Compared sales performance across regions
-- Created visualizations to summarize business insights
+A new column, `Total Sales`, was created by multiplying `Quantity` by `Unit Price`.
 
-## Key Insights
+## Key Questions Answered
+
+- What is the total revenue?
+- What is the total number of orders?
+- What is the average order value?
+- Which months generated the highest revenue?
+- Which products generated the most revenue?
+- Which product categories performed best?
+- Which regions generated the most sales?
+- Which payment methods were used most frequently?
+
+## Key Metrics
+
+- Total Revenue
+- Total Orders
+- Total Quantity Sold
+- Average Order Value
+
+## Key Findings
+
 - Electronics generated the highest revenue among all product categories.
-- Cairo was one of the strongest performing regions.
-- Laptops and smartphones contributed significantly to total revenue.
-- Monthly revenue varied based on high-value product purchases.
+- Laptops and smartphones were among the strongest contributors to total revenue.
+- Cairo showed strong regional sales performance.
+- Monthly revenue changed depending on high-value product purchases.
+- Credit card and cash were commonly used payment methods.
+
+## Visualizations
+
+### Monthly Revenue Trend
+
+![Monthly Revenue Trend](outputs/monthly_revenue.png)
+
+### Revenue by Product
+
+![Revenue by Product](outputs/revenue_by_product.png)
+
+### Revenue by Category
+
+![Revenue by Category](outputs/revenue_by_category.png)
+
+### Revenue by Region
+
+![Revenue by Region](outputs/revenue_by_region.png)
+
+### Orders by Payment Method
+
+![Orders by Payment Method](outputs/orders_by_payment_method.png)
 
 ## Project Structure
+
 ```text
 sales-data-analysis/
 ├── data/
@@ -45,7 +88,10 @@ sales-data-analysis/
 │   └── sales_analysis.ipynb
 ├── outputs/
 │   ├── monthly_revenue.png
-│   ├── top_products.png
-│   └── sales_by_region.png
+│   ├── revenue_by_product.png
+│   ├── revenue_by_category.png
+│   ├── revenue_by_region.png
+│   └── orders_by_payment_method.png
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── .gitignore
